@@ -1,0 +1,16 @@
+{
+	"name": "adf-casco-dev",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "uksouth",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d3af371e-6564-4e73-b281-18d68c866181",
+		"tenantId": "da121781-72b5-4895-8425-f188eb1a6bb4"
+	}
+}
